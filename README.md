@@ -14,7 +14,8 @@ Este perfil reúne projetos pessoais, estudos e experimentos voltados à evoluç
 
 ### Backend
 - Python
-- JavaScript 
+- JavaScript
+- TypeScript
 - Django / Django REST Framework
 - ExpressJS
 - Autenticação JWT
