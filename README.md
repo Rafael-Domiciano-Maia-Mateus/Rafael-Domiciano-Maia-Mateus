@@ -28,6 +28,7 @@ Este perfil reúne projetos pessoais, estudos e experimentos voltados à evoluç
 ### Ferramentas
 - Git & GitHub
 - Vercel
+- Cloudflare
 
 ---
 
